@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical Exam App</title>
+<link rel="stylesheet" href="template.css">
+</head>
+<body>
+
+  <!-- 1. TOP HEADER -->
+  <header class="navbar">
+    <h1>Application Title</h1>
+  </header>
+
+  <!-- 2. MAIN CONTAINER (Centers everything on the page) -->
+  <main class="container">
+
+    <!-- SECTION A: TABLE / CATALOG (Use for Q1 Book Store, etc.) -->
+    <section class="card">
+      <h2>Catalog / Records</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Column 1</th>
+            <th>Column 2</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Data 1</td>
+            <td>Data 2</td>
+            <td><button class="btn" onclick="yourFunction()">Action</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- SECTION B: FORM CARD (Use for Q1 Purchase Form & Q2 Voter Form) -->
+    <section class="card">
+      <h2>Form Title</h2>
+      <form id="mainForm">
+        
+        <!-- Standard Text/Number/Email Input Block (Copy-Paste this block per field) -->
+        <div class="form-group">
+          <label for="field1">Field Label:</label>
+          <input type="text" id="field1" placeholder="Enter value" required>
+        </div>
+
+        <!-- Dropdown Block -->
+        <div class="form-group">
+          <label for="city">City:</label>
+          <select id="city">
+            <option value="Mumbai">Mumbai</option>
+            <option value="Pune">Pune</option>
+          </select>
+        </div>
+
+        <!-- Radio Button Block -->
+        <div class="form-group">
+          <label>Gender:</label>
+          <input type="radio" name="gender" value="Male"> Male
+          <input type="radio" name="gender" value="Female"> Female
+        </div>
+
+        <button type="submit" class="btn">Submit Button</button>
+      </form>
+
+      <!-- Dynamic Message Box (Hidden by default, shown via JS) -->
+      <div id="messageBox" class="alert hidden"></div>
+    </section>
+
+  </main>
+
+  <script>
+    /* JAVASCRIPT GOES HERE */
+  </script>
+</body>
+</html>
